@@ -65,7 +65,6 @@ def duplicate_top(stack: list[Any]):
 
 def underscore(stack: list[Any]):
     default_direction = ""
-    # TODO: maybe reinstate value? 
     value = stack.pop()
     if value == 0:
         default_direction = ">"
