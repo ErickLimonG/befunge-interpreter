@@ -1,4 +1,4 @@
-from instructions import addition, divition, greater_than, logical_not, modulo, multiplication, substraction
+from instructions import addition, division, greater_than, logical_not, modulo, multiplication, substraction
 import pytest
 
 
@@ -30,7 +30,7 @@ class TestInstructions:
     def test_divition(self):
         self.stack.append(6)
         self.stack.append(2)
-        divition(self.stack)
+        division(self.stack)
         assert self.stack.pop() == 3
 
     def test_modulo(self):
