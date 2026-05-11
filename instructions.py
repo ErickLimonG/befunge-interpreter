@@ -53,12 +53,26 @@ def greater_than(stack):
     else:
         stack.append(0)
 
-def duplicate_top(stack:list[Any]):
-    top = stack.pop()
-    if top:
-        stack.append(top*2)
-    else:
+
+def duplicate_top(stack: list[Any]):
+    if len(stack) == 0:
         stack.append(0)
+    else:
+        top = stack.pop()
+        stack.append(top)
+        stack.append(top)
+
+
+def underscore(stack: list[Any]):
+    default_direction = ""
+    # TODO: maybe reinstate value? 
+    value = stack.pop()
+    if value == 0:
+        default_direction = ">"
+    else:
+        default_direction = "<"
+    return default_direction
+
 
 def handle_direction(direction, pointer):
     if direction == ">":
