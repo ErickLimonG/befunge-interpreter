@@ -19,7 +19,7 @@ def multiplication(stack):
     stack.append(a * b)
 
 
-def divition(stack):
+def division(stack):
     a = stack.pop()
     b = stack.pop()
     if a == 0:
